@@ -1,5 +1,19 @@
 ---
-import Page from '../shared/layouts/Page.astro'
+import { getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ResumePage from '../components/ResumePage.astro';
+
+const entry = await getEntry('resume', 'pt');
+if (!entry) throw new Error('Portuguese resume entry not found.');
 ---
 
-<Page lang="en" />
+<BaseLayout
+  lang={entry.data.locale}
+  title={entry.data.seoTitle}
+  description={entry.data.description}
+  pathname="/"
+  name={entry.data.name}
+  contacts={entry.data.contacts}
+>
+  <ResumePage entry={entry} />
+</BaseLayout>
