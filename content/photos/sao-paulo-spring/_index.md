@@ -1,5 +1,6 @@
 +++
 title = "São Paulo's Spring"
+description = "Photographs from São Paulo's Spring. Light, concrete, and little moments."
 template = "prose.html"
 [extra]
 title = "São Paulo's Spring"

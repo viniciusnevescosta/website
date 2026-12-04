@@ -1,5 +1,6 @@
 +++
 title = "People's Park"
+description = "Photographs from People's Park. My first experience with a digital camera at People’s Park."
 template = "prose.html"
 [extra]
 title = "People's Park"

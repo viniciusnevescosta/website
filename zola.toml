@@ -31,6 +31,7 @@ anchors = "on"
 
 #=========================================================================================
 [extra]
+og_image = "img/portfolio-bridge.jpg"
 
 nav = [
   { name = "blog", path = "/blog/" },

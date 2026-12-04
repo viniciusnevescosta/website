@@ -25,7 +25,13 @@
 <meta property="og:description" content="{{ desc | striptags | trim }}">
 {% if url %}<meta property="og:url" content="{{ url | safe }}">{% endif %}
 {% if lang %}<meta property="og:locale" content="{{ lang | replace(from="-", to="_") }}">{% endif %}
-{% if og_image %}<meta property="og:image" content="{{ og_image | safe }}">{% endif %}
+{% if og_image %}<meta property="og:image" content="{{ og_image | safe }}">
+{% if not image %}
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Amber lights along a pedestrian bridge at night, photographed by Vinícius Costa">
+{% endif %}{% endif %}
 {% if page_type == "article" %}
 {% if published %}<meta property="article:published_time" content="{{ published }}">{% endif %}
 {% if updated %}<meta property="article:modified_time" content="{{ updated }}">{% endif %}

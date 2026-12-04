@@ -5,3 +5,17 @@
 <link rel="stylesheet" href="/gallery.css">
 <script defer src="/gallery.js"></script>
 {% endif %}
+{% if section is defined and section.path == "/" %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://viniciusnevescosta.com/","mainEntity":{"@type":"Person","@id":"https://viniciusnevescosta.com/#vinicius","name":"Vinícius Neves Costa","url":"https://viniciusnevescosta.com/","sameAs":["https://github.com/viniciusnevescosta","https://www.linkedin.com/in/viniciusnevescosta"]}}</script>
+{% elif page is defined and page.path is starting_with(pat="/blog/") %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | json_encode | replace(from="<", to="\\u003c") | safe }},
+  "datePublished": {{ page.date | json_encode | safe }},
+  "mainEntityOfPage": {{ page.permalink | json_encode | safe }},
+  "author": {"@type":"Person","@id":"https://viniciusnevescosta.com/#vinicius","name":"Vinícius Neves Costa","url":"https://viniciusnevescosta.com/"}
+}
+</script>
+{% endif %}

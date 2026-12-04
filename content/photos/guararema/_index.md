@@ -1,5 +1,6 @@
 +++
 title = "Guararema"
+description = "Photographs from Guararema. Mountains, river, calm streets, and fresh air."
 template = "prose.html"
 [extra]
 title = "Guararema"

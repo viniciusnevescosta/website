@@ -2,7 +2,7 @@
 
 {% block page %}homepage{% endblock page%}
 {% block lang %}{% if section.extra.lang %}{{ section.extra.lang }}{% else %}{{ section.lang }}{% endif %}{% endblock lang %}
-{% block title %}{{ config.title }}{% endblock title %}
+{% block title %}{{ config.title }} · Software & Photography{% endblock title %}
 {% block desc %}
   {%- if section.extra.lang %}{% set og_lang = section.extra.lang %}{% else %}{% set og_lang = section.lang %}{% endif -%}
   {{ <seo config
@@ -51,7 +51,7 @@
       {% endif %}
       <div id="text">
         <div>
-          <span id="name">{{ config.extra.name }}</span>
+          <h1 id="name" style="display:inline;font:inherit;margin:0">{{ config.extra.name }}</h1>
           {% if config.extra.handle %}
           <span id="id">@{{ config.extra.handle }}</span>
           {% endif %}

@@ -1,5 +1,6 @@
 +++
 title = "Lambari"
+description = "Photographs from Lambari. Capturing the beauty of this lovable city."
 template = "prose.html"
 [extra]
 title = "Lambari"

@@ -1,5 +1,6 @@
 +++
 title = "Canas & Cunha"
+description = "Photographs from Canas & Cunha. Mountains, countryside, and Kiko."
 template = "prose.html"
 [extra]
 title = "Canas & Cunha"
