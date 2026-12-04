@@ -1,6 +1,13 @@
 {% extends "readable-resume/templates/index.html" %}
 {% block title %}{{ section.title }} · {% if lang == "pt" %}Currículo{% else %}Résumé{% endif %}{% endblock title %}
 {% block head %}{{ super() }}
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{{ section.title }} · {% if lang == 'pt' %}Currículo{% else %}Résumé{% endif %}">
+<meta property="og:description" content="{{ section.description }}">
+<meta property="og:url" content="{{ section.permalink }}">
+<meta property="og:locale" content="{% if lang == 'pt' %}pt_BR{% else %}en_US{% endif %}">
+{% include "social-image.html" %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"{{ section.permalink | safe }}","inLanguage":"{{ lang }}","mainEntity":{"@type":"Person","@id":"https://viniciusnevescosta.com/#vinicius","name":"Vinícius Neves Costa","url":"https://viniciusnevescosta.com/","sameAs":["https://github.com/viniciusnevescosta","https://www.linkedin.com/in/viniciusnevescosta"]}}</script>
 <link rel="canonical" href="{{ section.permalink }}">
 <link rel="alternate" hreflang="pt" href="{{ config.base_url }}/pt/">
 <link rel="alternate" hreflang="en" href="{{ config.base_url }}/en/">

@@ -1,6 +1,6 @@
 +++
 title = "Vinícius Neves Costa"
-description = "Desenvolvedor full stack com cerca de 3 anos de experiência em produtos web, automação e cloud. Atuação em frontend, backend e infraestrutura, com entregas em Nuxt, React, Spring Boot, Node.js, AWS e Docker. Experiência com SaaS, ETL, redução de custos em nuvem e automação de workflows."
+description = "Currículo de Vinícius Neves Costa, desenvolvedor full stack pleno na DOOOR. Experiência, formação e tecnologias, com download em PDF."
 template = "resume.html"
 [extra]
 contact = [

@@ -2,5 +2,25 @@
   "framework": null,
   "installCommand": "npm ci --include=dev",
   "buildCommand": "bash scripts/build.sh",
-  "outputDirectory": "public"
+  "outputDirectory": "public",
+  "headers": [
+    {
+      "source": "/downloads/vinicius-neves-costa-pt.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://cv.viniciusnevescosta.com/pt/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/downloads/vinicius-neves-costa-en.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://cv.viniciusnevescosta.com/en/>; rel=\"canonical\""
+        }
+      ]
+    }
+  ]
 }
