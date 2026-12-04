@@ -1,5 +1,7 @@
 Study notes from basic to advanced in math. I'm learning using [Khan Academy](https://www.khanacademy.org).
 
+[Mathematics on my portfolio](https://viniciusnevescosta.com/notes/#mathematics)
+
 ## Elementary School
 1. [ ] Fundamentals of Mathematics
 2. [ ] Arithmetic
