@@ -50,14 +50,8 @@
       <img src="{{ get_url(path=config.extra.avatar) }}" alt="avatar">
       {% endif %}
       <div id="text">
-        <div>
-          <h1 id="name" style="display:inline;font:inherit;margin:0">{{ config.extra.name }}</h1>
-          {% if config.extra.handle %}
-          <span id="id">@{{ config.extra.handle }}</span>
-          {% endif %}
-        </div>
         {% if config.extra.bio %}
-        <div id="bio"> {{ config.extra.bio }} </div>
+        <h1 id="bio" style="font:inherit;margin:0">{{ config.extra.bio }}</h1>
         {% endif %}
       </div>
     </section>
