@@ -1,0 +1,12 @@
+{
+  "name": "vinicius-neves-costa-cv",
+  "private": true,
+  "scripts": {
+    "build": "zola build && node scripts/export-pdfs.mjs"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "158.0.0",
+    "puppeteer-core": "26.0.0",
+    "sirv": "3.0.2"
+  }
+}

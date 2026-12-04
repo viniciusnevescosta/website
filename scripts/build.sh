@@ -7,4 +7,4 @@ trap 'rm -rf "$tmp"' EXIT
 curl -fsSL --retry 3 "https://github.com/getzola/zola/releases/download/v${version}/${archive}" -o "$tmp/$archive"
 echo "7d77a4220a4f699cba2fc0e0c7859f780e887e269159ad4fab90e11ea16c906f  $tmp/$archive" | sha256sum -c -
 tar -xzf "$tmp/$archive" -C "$tmp"
-"$tmp/zola" build
+PATH="$tmp:$PATH" npm run build

@@ -19,8 +19,13 @@ text = "Full-stack developer with around 3 years of experience in web products, 
 title = "Experience"
 
 [[extra.sections.entries]]
+company = "DOOOR"
+title = "Mid-Level Full-Stack Developer"
+date = "Dec 2026 – Present"
+
+[[extra.sections.entries]]
 company = "MTP Brasil"
-title = "Web Developer"
+title = "Junior Full-Stack Developer"
 date = "Jan 2025 – Feb 2026"
 bullets = [
   "Worked on the development of a SaaS platform for interacting with customizable AI agents, integrating a Nuxt frontend, Spring Boot backend, Ollama, and PostgreSQL.",
