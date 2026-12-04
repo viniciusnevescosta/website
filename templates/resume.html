@@ -12,12 +12,17 @@
 {% endblock head %}
 {% block before_resume %}
 <aside class="controls" aria-label="{% if lang == 'pt' %}Opções do currículo{% else %}Résumé options{% endif %}">
-  <a class="home" href="https://viniciusnevescosta.com/">{% if lang == 'pt' %}Site principal{% else %}Personal website{% endif %}</a>
+  <a class="home" href="https://viniciusnevescosta.com/">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5.5 9v11h5v-6h3v6h5V9"/></svg>
+    <span>{% if lang == 'pt' %}Site principal{% else %}Website{% endif %}</span>
+  </a>
   <nav class="languages" aria-label="{% if lang == 'pt' %}Idioma{% else %}Language{% endif %}">
-    <a href="/pt/" hreflang="pt" lang="pt" data-lang="pt" {% if lang == 'pt' %}aria-current="page"{% endif %}>Português</a>
-    <a href="/en/" hreflang="en" lang="en" data-lang="en" {% if lang == 'en' %}aria-current="page"{% endif %}>English</a>
+    <a href="/pt/" hreflang="pt" lang="pt" data-lang="pt" aria-label="Português" {% if lang == 'pt' %}aria-current="page"{% endif %}>PT</a>
+    <a href="/en/" hreflang="en" lang="en" data-lang="en" aria-label="English" {% if lang == 'en' %}aria-current="page"{% endif %}>EN</a>
   </nav>
-  <a class="download" href="/downloads/vinicius-neves-costa-{{ lang }}.pdf" download>{% if lang == 'pt' %}Baixar PDF{% else %}Download PDF{% endif %}</a>
-  <button class="theme" hidden type="button" aria-pressed="false">{% if lang == 'pt' %}Tema escuro{% else %}Dark theme{% endif %}</button>
+  <a class="download" href="/downloads/vinicius-neves-costa-{{ lang }}.pdf" download>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z M13 3v5h5 M9 12h6 M9 16h5"/></svg>
+    <span>{% if lang == 'pt' %}Baixar PDF{% else %}Download PDF{% endif %}</span>
+  </a>
 </aside>
 {% endblock before_resume %}
