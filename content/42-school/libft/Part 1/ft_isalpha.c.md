@@ -55,7 +55,7 @@ STANDARDS
      The isalpha() function conforms to ISO/IEC 9899:1990 (“ISO C90”).
 ```
 
-# Action
+## Action
 
 I implicitly compered the letters, this is a C ASCII feature. Each letter has a number value on the ASCII table.
 

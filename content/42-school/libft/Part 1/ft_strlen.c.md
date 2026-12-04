@@ -36,7 +36,7 @@ STANDARDS
      The strlen() function conforms to ISO/IEC 9899:1990 (“ISO C90”).
 ```
 
-# Action
+## Action
 
 The solution was pretty straightforward. We just need to count the characters using a loop, until the null byte, a.k.a ```\0```.
 

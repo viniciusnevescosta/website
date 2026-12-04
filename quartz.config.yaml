@@ -1,5 +1,6 @@
 extends: default
 configuration:
+  pageTitleSuffix: " · Vinícius Costa"
   pageTitle: Vinícius Costa · Notes
   baseUrl: notes.viniciusnevescosta.com
 plugins:
