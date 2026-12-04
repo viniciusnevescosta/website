@@ -45,16 +45,11 @@
 {% block content %}
 <div id="wrapper">
   <main>
+    {% if config.extra.avatar %}
     <section id="info">
-      {% if config.extra.avatar %}
       <img src="{{ get_url(path=config.extra.avatar) }}" alt="avatar">
-      {% endif %}
-      <div id="text">
-        {% if config.extra.bio %}
-        <h1 id="bio" style="font:inherit;margin:0">{{ config.extra.bio }}</h1>
-        {% endif %}
-      </div>
     </section>
+    {% endif %}
     <section id="links">
       <div id="left">
         {% for item in config.extra.nav %}
