@@ -1,4 +1,18 @@
 {
-  "cleanUrls": true
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "bash scripts/build.sh",
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/sitemap-index.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap-0.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    }
+  ]
 }
-

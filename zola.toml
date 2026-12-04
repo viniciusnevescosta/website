@@ -1,0 +1,59 @@
+base_url = "https://viniciusnevescosta.com"
+title = "Vinícius Neves Costa"
+description = "Software development, Linux, personal projects and photography by Vinícius Neves Costa."
+default_language = "en"
+theme = "serene"
+output_dir = "public"
+compile_sass = true
+minify_html = false
+build_search_index = false
+generate_feeds = true
+feed_filenames = ["rss.xml"]
+taxonomies = [{ name = "tags" }, { name = "categories" }]
+
+[markdown]
+render_emoji = false
+external_links_target_blank = false
+external_links_no_follow = true
+external_links_no_referrer = true
+smart_punctuation = false
+github_alerts = true
+
+[markdown.highlighting]
+style = "class"
+light_theme = "github-light"
+dark_theme = "github-dark"
+
+[slugify]
+paths = "on"
+taxonomies = "on"
+anchors = "on"
+
+#=========================================================================================
+[extra]
+
+nav = [
+  { name = "blog", path = "/blog/" },
+  { name = "projects", path = "/projects/" },
+  { name = "photos", path = "/photos/" },
+  { name = "cv", path = "https://cv.viniciusnevescosta.com/" },
+  { name = "notes", path = "https://notes.viniciusnevescosta.com/" },
+]
+name = "Vinícius Neves Costa"
+handle = "viniciusnevescosta"
+bio = "Programmer and software engineering student"
+links = [
+  { name = "GitHub", icon = "github", url = "https://github.com/viniciusnevescosta" },
+  { name = "LinkedIn", icon = "linkedin", url = "https://www.linkedin.com/in/viniciusnevescosta" },
+  { name = "Email", icon = "email", url = "mailto:contact@viniciusnevescosta.com" },
+]
+blog_section_path = "/blog"
+back_link_text = "Back"
+color_scheme = "auto"
+footer_copyright = "© Vinícius Neves Costa"
+footer_credits = true
+not_found_error_text = "Page not found"
+not_found_recover_text = "Back to home"
+date_format = "%b %-d, %Y"
+toc = true
+code_copy = true

@@ -1,0 +1,9 @@
+{% extends "prose.html" %}
+{% block content %}
+<div id="wrapper"><main>
+  {{ <back_link path={get_url(path="/")} config /> }}
+  {% include "_section_title.html" %}
+  {% include "gallery-grid.html" %}
+  {% include "_footer.html" %}
+</main></div>
+{% endblock content %}

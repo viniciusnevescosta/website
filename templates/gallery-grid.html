@@ -1,0 +1,14 @@
+{% set photos = load_data(path="data/photos.json") | sort(attribute="publishedAt") | reverse %}
+<nav class="albums" aria-label="Photo albums">
+{% set albums = get_section(path="photos/_index.md") %}
+{% for album in albums.subsections %}{% set album = get_section(path=album, metadata_only=true) %}<a href="{{ album.permalink }}">{{ album.title }}</a> {% endfor %}
+<a href="https://unsplash.com/@viniciusnevescosta">Unsplash</a>
+</nav>
+<div class="gallery-grid">
+{% for photo in photos %}
+<figure>
+<a href="{{ photo.urlFull }}" aria-label="{{ photo.altText or 'Open photograph' }}"><img src="{{ photo.url }}" alt="{{ photo.altText or '' }}" loading="lazy" decoding="async" width="{{ photo.width }}" height="{{ photo.height }}"></a>
+<figcaption>{{ photo.publishedAt | date(format="%b %Y") }}{% if photo.camera %} · {{ photo.camera }}{% endif %}{% if photo.aperture %} · f/{{ photo.aperture }}{% endif %}{% if photo.shutterSpeed %} · {{ photo.shutterSpeed }} s{% endif %}{% if photo.iso %} · ISO {{ photo.iso }}{% endif %}</figcaption>
+</figure>
+{% endfor %}
+</div>
