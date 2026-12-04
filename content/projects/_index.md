@@ -22,7 +22,7 @@ For [Born2beRoot](https://github.com/viniciusnevescosta/Born2beRoot), I set up a
 
 [ft_printf](https://github.com/viniciusnevescosta/ft_printf) is my version of C’s `printf`, with support for strings, numbers and pointers.
 
-[Libft](https://github.com/viniciusnevescosta/Libft) is my library of C functions for working with strings, memory and linked lists.
+<a id="libft" href="https://github.com/viniciusnevescosta/Libft">Libft</a> is my library of C functions for working with strings, memory and linked lists. I kept <a href="https://notes.viniciusnevescosta.com/42-school/libft/">notes on the functions I wrote</a>.
 
 [Piscine](https://github.com/viniciusnevescosta/Piscine) holds my first C exercises at 42, where I practiced working with pointers, arrays and strings.
 
