@@ -1,0 +1,9 @@
+extends: default
+configuration:
+  pageTitle: Vinícius Costa · Notes
+  baseUrl: notes.viniciusnevescosta.com
+plugins:
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        Personal website: https://viniciusnevescosta.com/
