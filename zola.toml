@@ -1,6 +1,6 @@
 base_url = "https://viniciusnevescosta.com"
 title = "Vinícius Neves Costa"
-description = "Software development, Linux, personal projects and photography by Vinícius Neves Costa."
+description = "Explore Vinícius Neves Costa’s programming projects at 42 São Paulo, essays on Linux and open source, and photographs of Brazilian cities and landscapes."
 default_language = "en"
 theme = "serene"
 output_dir = "public"
