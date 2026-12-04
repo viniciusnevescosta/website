@@ -8,6 +8,6 @@ recent_more_text = "All posts"
 footer = true
 +++
 
-I’m drawn to open source and native software. Most of what I build starts with a real problem I had and couldn’t find a good enough solution for.
+Most of what I build starts with a real problem I had and couldn’t find a good enough solution for.
 
 Here you’ll find my [writeups](@/blog/_index.md), [projects](@/projects/_index.md), [study notes](@/notes/_index.md) and [photography](@/photos/_index.md). Feel free to [get in touch](mailto:contact@viniciusnevescosta.com).
