@@ -1,0 +1,10 @@
+base_url = "https://cv.viniciusnevescosta.com"
+title = "Vinícius Neves Costa"
+default_language = "pt"
+theme = "readable-resume"
+[languages.en]
+title = "Vinícius Neves Costa"
+[markdown]
+smart_punctuation = true
+[extra]
+resume_paper = "a4"

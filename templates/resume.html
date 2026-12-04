@@ -1,0 +1,22 @@
+{% extends "readable-resume/templates/index.html" %}
+{% block title %}{{ section.title }} · {% if lang == "pt" %}Currículo{% else %}Résumé{% endif %}{% endblock title %}
+{% block head %}{{ super() }}
+<link rel="canonical" href="{{ section.permalink }}">
+<link rel="alternate" hreflang="pt" href="{{ config.base_url }}/pt/">
+<link rel="alternate" hreflang="en" href="{{ config.base_url }}/en/">
+<link rel="alternate" hreflang="x-default" href="{{ config.base_url }}/">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/sidebar.css">
+<script defer src="/preferences.js"></script>
+{% endblock head %}
+{% block before_resume %}
+<aside class="controls" aria-label="{% if lang == 'pt' %}Opções do currículo{% else %}Résumé options{% endif %}">
+  <a class="home" href="https://viniciusnevescosta.com/">{% if lang == 'pt' %}Site principal{% else %}Personal website{% endif %}</a>
+  <nav class="languages" aria-label="{% if lang == 'pt' %}Idioma{% else %}Language{% endif %}">
+    <a href="/pt/" hreflang="pt" lang="pt" data-lang="pt" {% if lang == 'pt' %}aria-current="page"{% endif %}>Português</a>
+    <a href="/en/" hreflang="en" lang="en" data-lang="en" {% if lang == 'en' %}aria-current="page"{% endif %}>English</a>
+  </nav>
+  <a class="download" href="/downloads/vinicius-neves-costa-{{ lang }}.pdf" download>{% if lang == 'pt' %}Baixar PDF{% else %}Download PDF{% endif %}</a>
+  <button class="theme" hidden type="button" aria-pressed="false">{% if lang == 'pt' %}Tema escuro{% else %}Dark theme{% endif %}</button>
+</aside>
+{% endblock before_resume %}

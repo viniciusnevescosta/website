@@ -1,18 +1,5 @@
-# Vinícius Costa - Resume
+# Vinícius Neves Costa · CV
 
-My minimalist, responsive curriculum vitae with multi-language support and modern web practices.
+Bilingual résumé built with Zola 0.23.6 and Readable Resume. The root selects a language from the visitor’s saved choice or browser preferences. Share `/pt/` or `/en/` to link directly to one version.
 
-<!--![image](https://github.com/user-attachments/assets/e9ab59ec-ffce-46cd-ae48-9e583e553247)-->
-
-## Core Features
-
-- **Smart Themes**: Light/dark mode toggle with CSS custom properties
-- **Multi-Lingual**: English and Portuguese support
-- **Fluid Responsiveness**: Optimized for all screen sizes
-- **Print-Ready**: Clean formatting for physical copies
-- **Accessibility First**: Semantic HTML and ARIA labels
-
-## License
-
-Distributed under MIT License.
-See [LICENSE](LICENSE) file for full terms.
+Edit `content/pt/_index.md` and `content/_index.en.md`. Run `zola build`, then `python3 scripts/export-pdfs.py` with Chrome or Chromium installed, and commit both updated PDFs. Set `CHROME_BIN` to select another Chromium executable. Run `zola serve` for a local preview. Vercel builds from this repository.

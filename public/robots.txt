@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://resume.viniciusnevescosta.com/sitemap-index.xml
