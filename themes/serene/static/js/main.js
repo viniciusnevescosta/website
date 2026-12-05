@@ -116,6 +116,34 @@ function enableTocTooltip() {
   toggleTooltip();
 }
 
+function enableTocProgress() {
+  const sections = Array.from(document.querySelectorAll('aside nav a[href^="#"]'), link => ({
+    link,
+    heading: document.getElementById(decodeURIComponent(link.hash.slice(1))),
+  })).filter(section => section.heading);
+  if (!sections.length) return;
+
+  let current;
+  const update = () => {
+    const readingLine = 32;
+    let reached = sections.findLastIndex(({ heading }) => heading.getBoundingClientRect().top <= readingLine);
+    if (window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+      reached = sections.length - 1;
+    }
+    if (reached === current) return;
+    current = reached;
+    sections.forEach(({ link }, index) => {
+      link.classList.toggle('reached', index <= current);
+      if (index === current) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  window.addEventListener('pageshow', update);
+  update();
+}
+
 function addCopyBtns() {
   const cfg = document.querySelector('#copy-cfg');
   if (!cfg) return;
@@ -262,6 +290,7 @@ if (document.body.classList.contains('post')) {
   enableOutdateAlert();
   addBackToTopBtn();
   enableTocTooltip();
+  enableTocProgress();
 }
 if (document.querySelector('.prose')) {
   addCopyBtns();

@@ -1337,6 +1337,12 @@ body.blog {
 /* post page
   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
 
+@media (prefers-reduced-motion: no-preference) {
+  html:has(body.post aside nav) {
+    scroll-behavior: smooth;
+  }
+}
+
 body.post {
   #wrapper {
     display: flex;
@@ -1466,6 +1472,14 @@ body.post {
       color: var(--text-pale-color);
       position: relative;
       padding: 0 1em;
+
+      &.reached {
+        color: var(--primary-color);
+      }
+
+      &[aria-current="location"] {
+        font-weight: 600;
+      }
 
       &.h3 {
         margin-left: 1.5em;
