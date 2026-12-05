@@ -153,6 +153,13 @@
       ] -%}
     {%- elif kind == "company" -%}
       {#- Company and location, then the job title in italics with the dates -#}
+      {%- if not loop.first -%}
+        {%- set previous = resume_section.entries[loop.index0 - 1] -%}
+        {%- if previous.company is defined and previous.company == entry.company and (previous.location | default(value="")) == (entry.location | default(value="")) -%}
+          {%- set company = "" -%}
+          {%- set location = "" -%}
+        {%- endif -%}
+      {%- endif -%}
       {%- set rows = [
         [("<strong>" ~ company ~ "</strong>") if company else "", location],
         [("<em>" ~ job_title ~ "</em>") if job_title else "", date],
