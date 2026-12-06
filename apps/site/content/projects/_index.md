@@ -26,13 +26,15 @@ For [Born2beRoot](https://github.com/viniciusnevescosta/Born2beRoot), I set up a
 
 [Piscine](https://github.com/viniciusnevescosta/Piscine) holds my first C exercises at 42, where I practiced working with pointers, arrays and strings.
 
-## Etec Jardim Ângela
+## Etec
 
 For my [final project](@/projects/frogdevs/index.md), our team, FrogDevs, worked with Equilíbrio Natural, a local business with two stores.
 
-- The [inventory app](https://github.com/FrogDevs/equilibrionatural-controle_estoque) helped staff track stock and expiration dates across both stores.
-- The [Equilíbrio Natural website](https://github.com/FrogDevs/equilibrionatural-website) let customers find a store and check which products were available there.
-- On the [FrogDevs website](https://github.com/FrogDevs/website), we introduced the team and showed what we built.
+The [inventory app](https://github.com/FrogDevs/equilibrionatural-controle_estoque) helped staff track stock and expiration dates across both stores.
+
+The [Equilíbrio Natural website](https://github.com/FrogDevs/equilibrionatural-website) let customers find a store and check which products were available there.
+
+On the [FrogDevs website](https://github.com/FrogDevs/website), we introduced the team and showed what we built.
 
 ## Tools
 
