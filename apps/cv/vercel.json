@@ -11,7 +11,7 @@
   ],
   "functions": {
     "api/resume.mjs": {
-      "includeFiles": "{public/pt/index.html,public/en/index.html,public/sidebar.css,node_modules/@sparticuz/chromium/bin/**}",
+      "includeFiles": "{public/pt/index.html,public/en/index.html,public/sidebar.css,public/fonts/*.woff2,node_modules/@sparticuz/chromium/bin/**}",
       "maxDuration": 60
     }
   }

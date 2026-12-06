@@ -2,6 +2,19 @@ import { readFile } from "node:fs/promises";
 import chromium from "@sparticuz/chromium";
 import puppeteer from "puppeteer-core";
 
+// The print browser runs offline. Embed the same font files referenced by the web stylesheet.
+async function printStyles() {
+  const stylesheet = new URL("../public/sidebar.css", import.meta.url);
+  const css = await readFile(stylesheet, "utf8");
+  const fontURLs = /url\("(fonts\/[\w-]+\.woff2)"\)/g;
+  const embedded = new Map();
+  for (const [, path] of css.matchAll(fontURLs)) {
+    const font = await readFile(new URL(path, stylesheet));
+    embedded.set(path, font.toString("base64"));
+  }
+  return css.replace(fontURLs, (_, path) => `url("data:font/woff2;base64,${embedded.get(path)}")`);
+}
+
 export default async function resumePdf(request, response) {
   const lang = new URL(request.url, "http://localhost").searchParams.get("lang");
   response.setHeader("Cache-Control", "no-store");
@@ -19,7 +32,7 @@ export default async function resumePdf(request, response) {
   try {
     const [html, css] = await Promise.all([
       readFile(new URL(`../public/${lang}/index.html`, import.meta.url), "utf8"),
-      readFile(new URL("../public/sidebar.css", import.meta.url), "utf8"),
+      printStyles(),
     ]);
     const localChrome = process.env.CHROME_BIN ||
       (process.platform === "darwin" ? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" : "");
@@ -34,6 +47,12 @@ export default async function resumePdf(request, response) {
     await page.emulateMediaType("print");
     await page.setContent(html, { waitUntil: "domcontentloaded" });
     await page.addStyleTag({ content: css });
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+      for (const face of document.fonts) {
+        if (face.status === "error") throw new Error(`Could not load ${face.family}`);
+      }
+    });
     const pdf = await page.pdf({ preferCSSPageSize: true, printBackground: true });
     response.writeHead(200, {
       "Content-Type": "application/pdf",
