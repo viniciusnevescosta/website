@@ -15,7 +15,7 @@ cd apps/site
 zola serve
 ```
 
-Open [localhost:1111](http://localhost:1111). Edit the homepage in `content/_index.md`, articles in `content/blog/`, and projects in `content/projects/`. The photo gallery reads from `data/photos.json`.
+Open [localhost:1111](http://localhost:1111). Edit the homepage in `content/_index.md`, articles in `content/blog/`, and projects in `content/projects/`. The photo gallery reads from `data/photos.json`. See the [portfolio README](apps/site/README.md) for instructions on editing the Serene theme with Tailwind CSS.
 
 ## Résumé
 

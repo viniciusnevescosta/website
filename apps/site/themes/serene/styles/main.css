@@ -1,0 +1,21 @@
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(tw) source(none);
+
+@import "./theme.css";
+@import "./normalize.css";
+
+@source "../templates";
+@source "../../../templates";
+
+@custom-variant phone {
+  @media (max-width: 425px) {
+    @slot;
+  }
+}
+
+@theme inline {
+  --color-accent: var(--primary-color);
+  --color-muted: var(--text-pale-color);
+  --color-ink: var(--text-color);
+  --color-canvas: var(--bg-color);
+}

@@ -43,15 +43,15 @@
 {% endblock head %}
 
 {% block content %}
-<div id="wrapper">
+<div id="wrapper" class="tw:flex tw:flex-col tw:justify-center">
   <main>
     {% if config.extra.avatar %}
     <section id="info">
       <img src="{{ get_url(path=config.extra.avatar) }}" alt="avatar">
     </section>
     {% endif %}
-    <section id="links">
-      <div id="left">
+    <section id="links" class="tw:flex tw:flex-wrap tw:items-center tw:justify-between tw:gap-[1em]">
+      <div id="left" class="tw:flex tw:flex-wrap tw:gap-[1em] tw:phone:gap-[0.75em]">
         {% for item in config.extra.nav %}
         {% if item.path is starting_with(pat="/") and item.path is not starting_with(pat="//") %}
         <a href="{{ get_url(path=item.path) }}" class="instant">{{ item.name }}</a>
@@ -60,7 +60,7 @@
         {% endif %}
         {% endfor %}
       </div>
-      <div id="right">
+      <div id="right" class="tw:flex tw:gap-[0.7em] tw:phone:gap-[0.5em]">
         {% for link in config.extra.links %}
         <a href="{{ link.url }}" aria-label="{{ link.name }}" target="_blank" rel='noreferrer noopener{% if link.rel_me%} me{% endif %}'>
           {% set icon_path = "icon/" ~ link.icon ~ ".svg" %}

@@ -1,0 +1,12 @@
+{
+  "name": "vinicius-portfolio",
+  "private": true,
+  "scripts": {
+    "styles": "tailwindcss -i themes/serene/styles/main.css -o themes/serene/static/main.css --minify",
+    "build": "npm run styles && zola build"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "installCommand": "",
+  "installCommand": "npm ci --include=dev",
   "buildCommand": "bash scripts/build.sh",
   "outputDirectory": "public",
   "redirects": [

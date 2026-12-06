@@ -10,4 +10,4 @@ tar -xzf "$tmp/$archive" -C "$tmp"
 if [[ -n "${UNSPLASH_ACCESS_KEY:-}" && -n "${UNSPLASH_USERNAME:-}" ]]; then
   node --experimental-strip-types scripts/fetch_unsplash.ts || echo "Using the committed photo gallery." >&2
 fi
-"$tmp/zola" build
+PATH="$tmp:$PATH" npm run build
