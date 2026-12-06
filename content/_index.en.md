@@ -5,15 +5,15 @@ template = "resume.html"
 [extra]
 contact = [
   { text = "viniciusnevescosta.com", url = "https://viniciusnevescosta.com/" },
-  { text = "linkedin.com/in/viniciusnevescosta", url = "https://www.linkedin.com/in/viniciusnevescosta" },
-  { text = "github.com/viniciusnevescosta", url = "https://github.com/viniciusnevescosta" },
-  { text = "+55 (11) 92012-0510", url = "tel:+5511920120510" },
+  { text = "LinkedIn", url = "https://www.linkedin.com/in/viniciusnevescosta" },
+  { text = "Github", url = "https://github.com/viniciusnevescosta" },
+  { text = "+55 11 92012-0510", url = "tel:+5511920120510" },
   { text = "contact@viniciusnevescosta.com", url = "mailto:contact@viniciusnevescosta.com" },
 ]
 
 [[extra.sections]]
 title = "Summary"
-text = "Full-stack developer with around 3 years of experience in web products, automation, and cloud. Experience across frontend, backend, and infrastructure, with deliveries using Nuxt, React, Spring Boot, Node.js, AWS, and Docker. Experience with SaaS, ETL, cloud cost reduction, and workflow automation."
+text = "Full-stack developer with experience in web products, automation, and cloud. Experience across frontend, backend, and infrastructure, with deliveries using Nuxt, React, Spring Boot, Node.js, AWS, and Docker. Experience with SaaS, ETL, cloud cost reduction, and workflow automation."
 
 [[extra.sections]]
 title = "Experience"

@@ -31,5 +31,8 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z M13 3v5h5 M9 12h6 M9 16h5"/></svg>
     <span>{% if lang == 'pt' %}Baixar PDF{% else %}Download PDF{% endif %}</span>
   </a>
+  <div class="pdf-status" role="status" aria-live="polite" aria-atomic="true"
+       data-loading="{% if lang == 'pt' %}Gerando seu PDF…{% else %}Generating your PDF…{% endif %}"
+       data-error="{% if lang == 'pt' %}Não foi possível gerar o PDF. Clique em baixar para tentar novamente.{% else %}Couldn’t generate the PDF. Select download to try again.{% endif %}"></div>
 </aside>
 {% endblock before_resume %}

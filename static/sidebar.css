@@ -1,4 +1,9 @@
 @media screen {
+  :root {
+    --desk: #191c20;
+    background: var(--desk);
+  }
+
   body {
     display: grid;
     grid-template-columns: 10rem minmax(0, var(--sheet-width));
@@ -16,7 +21,7 @@
     justify-items: start;
     gap: .3rem;
     padding-top: 1rem;
-    color: #47565e;
+    color: #b8bfc5;
     font: 500 .9rem/1.4 var(--font-ui);
   }
 
@@ -31,12 +36,12 @@
   }
 
   .controls a:hover {
-    color: #243640;
-    background: rgb(36 54 64 / 6%);
+    color: #f4f5f6;
+    background: rgb(255 255 255 / 8%);
   }
 
   .controls a:focus-visible {
-    outline: 2px solid #356174;
+    outline: 2px solid #a8c6d8;
     outline-offset: 1px;
   }
 
@@ -58,7 +63,7 @@
 
   .languages a { justify-content: center; min-width: 2.4rem; }
   .languages [aria-current] {
-    color: #243640;
+    color: #f4f5f6;
     font-weight: 650;
     text-decoration: underline;
     text-decoration-thickness: 2px;
@@ -81,6 +86,10 @@
   .controls .home { margin-inline-end: auto; }
 }
 
+@media screen and (max-width: 8.75in) {
+  body { padding: 0 .5rem .75rem; }
+}
+
 @media screen and (max-width: 24rem) {
   .controls { column-gap: .2rem; }
   .controls .home svg { display: none; }
@@ -90,3 +99,22 @@
 @media print { .controls { display: none; } }
 
 .contact a[href^="tel:"] { white-space: nowrap; }
+
+@media screen {
+  .download[aria-busy="true"] { cursor: progress; }
+  .pdf-status:not(:empty) {
+    position: fixed;
+    z-index: 2;
+    bottom: max(1.25rem, env(safe-area-inset-bottom));
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: calc(100vw - 2rem);
+    padding: .75rem 1rem;
+    border: 1px solid #555c64;
+    border-radius: .5rem;
+    background: #262a2f;
+    color: #fff;
+    box-shadow: 0 4px 16px rgb(0 0 0 / 22%);
+  }
+}
