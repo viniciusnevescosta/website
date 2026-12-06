@@ -4,7 +4,7 @@ description = "Résumé of Vinícius Neves Costa, a mid-level full-stack develop
 template = "resume.html"
 [extra]
 contact = [
-  { text = "viniciusnevescosta.com", url = "https://viniciusnevescosta.com/" },
+  { text = "Website", url = "https://viniciusnevescosta.com/" },
   { text = "LinkedIn", url = "https://www.linkedin.com/in/viniciusnevescosta" },
   { text = "Github", url = "https://github.com/viniciusnevescosta" },
   { text = "+55 11 92012-0510", url = "tel:+5511920120510" },
