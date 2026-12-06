@@ -1,5 +1,4 @@
 import { readFile } from "node:fs/promises";
-import { join } from "node:path";
 import chromium from "@sparticuz/chromium";
 import puppeteer from "puppeteer-core";
 
@@ -18,10 +17,9 @@ export default async function resumePdf(request, response) {
 
   let browser;
   try {
-    const output = join(process.cwd(), "public");
     const [html, css] = await Promise.all([
-      readFile(join(output, lang, "index.html"), "utf8"),
-      readFile(join(output, "sidebar.css"), "utf8"),
+      readFile(new URL(`../public/${lang}/index.html`, import.meta.url), "utf8"),
+      readFile(new URL("../public/sidebar.css", import.meta.url), "utf8"),
     ]);
     const localChrome = process.env.CHROME_BIN ||
       (process.platform === "darwin" ? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" : "");
