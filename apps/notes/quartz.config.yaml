@@ -7,8 +7,4 @@ plugins:
   - source: "@quartz-community/page-title"
     enabled: false
   - source: "@quartz-community/footer"
-    options:
-      links:
-        GitHub: null
-        Discord Community: null
-        Personal website: https://viniciusnevescosta.com/
+    enabled: false

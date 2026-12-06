@@ -1,3 +1,6 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+.site-footer {
+  margin-bottom: 4rem;
+  opacity: 0.85;
+}
