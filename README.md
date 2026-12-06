@@ -1,5 +1,3 @@
-# Vinícius Neves Costa
-
 Source code for my personal website, bilingual résumé, and study notes.
 
 | Project | Source | Live site |
