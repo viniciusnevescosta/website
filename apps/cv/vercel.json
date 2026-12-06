@@ -1,0 +1,18 @@
+{
+  "framework": null,
+  "installCommand": "npm ci --include=dev",
+  "buildCommand": "bash scripts/build.sh",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/downloads/vinicius-neves-costa-:lang(pt|en).pdf",
+      "destination": "/api/resume?lang=:lang"
+    }
+  ],
+  "functions": {
+    "api/resume.mjs": {
+      "includeFiles": "{public/pt/index.html,public/en/index.html,public/sidebar.css,node_modules/@sparticuz/chromium/bin/**}",
+      "maxDuration": 60
+    }
+  }
+}

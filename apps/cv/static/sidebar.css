@@ -1,0 +1,120 @@
+@media screen {
+  :root {
+    --desk: #191c20;
+    background: var(--desk);
+  }
+
+  body {
+    display: grid;
+    grid-template-columns: 10rem minmax(0, var(--sheet-width));
+    gap: 2rem;
+    justify-content: center;
+    align-items: start;
+  }
+
+  .sheet { width: 100%; }
+
+  .controls {
+    position: sticky;
+    top: 2rem;
+    display: grid;
+    justify-items: start;
+    gap: .3rem;
+    padding-top: 1rem;
+    color: #b8bfc5;
+    font: 500 .9rem/1.4 var(--font-ui);
+  }
+
+  .controls a {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    min-height: 2.75rem;
+    padding-inline: .5rem;
+    border-radius: .3rem;
+    text-decoration: none;
+  }
+
+  .controls a:hover {
+    color: #f4f5f6;
+    background: rgb(255 255 255 / 8%);
+  }
+
+  .controls a:focus-visible {
+    outline: 2px solid #a8c6d8;
+    outline-offset: 1px;
+  }
+
+  .controls svg {
+    width: 1rem;
+    height: 1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .languages {
+    display: flex;
+    align-items: center;
+    gap: .125rem;
+  }
+
+  .languages a { justify-content: center; min-width: 2.4rem; }
+  .languages [aria-current] {
+    color: #f4f5f6;
+    font-weight: 650;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: .34em;
+  }
+}
+
+@media screen and (max-width: 65rem) {
+  body { display: block; }
+  .controls {
+    position: static;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .15rem .6rem;
+    max-width: var(--sheet-width);
+    margin: 0 auto;
+    padding: .35rem .5rem;
+  }
+  .controls .home { margin-inline-end: auto; }
+}
+
+@media screen and (max-width: 8.75in) {
+  body { padding: 0 .5rem .75rem; }
+}
+
+@media screen and (max-width: 24rem) {
+  .controls { column-gap: .2rem; }
+  .controls .home svg { display: none; }
+  .controls a { padding-inline: .35rem; }
+}
+
+@media print { .controls { display: none; } }
+
+.contact a[href^="tel:"] { white-space: nowrap; }
+
+@media screen {
+  .download[aria-busy="true"] { cursor: progress; }
+  .pdf-status:not(:empty) {
+    position: fixed;
+    z-index: 2;
+    bottom: max(1.25rem, env(safe-area-inset-bottom));
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: calc(100vw - 2rem);
+    padding: .75rem 1rem;
+    border: 1px solid #555c64;
+    border-radius: .5rem;
+    background: #262a2f;
+    color: #fff;
+    box-shadow: 0 4px 16px rgb(0 0 0 / 22%);
+  }
+}
