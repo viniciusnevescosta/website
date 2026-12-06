@@ -49,6 +49,9 @@
 <div id="wrapper">
   <main>
     {{ <back_link path={get_url(path="/")} config /> }}
+    {% if "photos/_index.md" in section.ancestors %}
+    {% include "_site_navigation.html" %}
+    {% endif %}
     {% include "_section_title.html" %}
     <div>
       {% set allow_copy = section.extra.code_copy if section.extra.code_copy is defined else (config.extra.code_copy if config.extra.code_copy is defined else false) %}

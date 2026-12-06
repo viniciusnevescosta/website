@@ -1045,45 +1045,48 @@ body.homepage {
     }
   }
 
-  #links {
+  #brief {
     padding: 0 15px;
-    margin: 2em 0 2.5em;
+  }
+}
 
+#links {
+  padding: 0 15px;
+  margin: 2em 0 2.5em;
 
-    a,
-    button {
-      -webkit-tap-highlight-color: transparent;
-      @apply tw:no-underline;
-      line-height: 0;
-      @apply tw:text-ink;
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+    @apply tw:no-underline;
+    line-height: 0;
+    @apply tw:text-ink;
 
-      &:hover {
+    &:hover {
+      @apply tw:text-accent;
+    }
+  }
+
+  #left {
+    a {
+      border-bottom: 1.5px solid var(--primary-color);
+      line-height: 1.5;
+
+      &[aria-current] {
         @apply tw:text-accent;
       }
-    }
 
-    #left {
-      a {
-        border-bottom: 1.5px solid var(--primary-color);
-        line-height: 1.5;
-
-        &.external {
-          @apply tw:cursor-ne-resize;
-        }
-      }
-    }
-
-    #right {
-      button {
-        padding: 0;
-        border: none;
-        @apply tw:bg-transparent tw:cursor-pointer;
+      &.external {
+        @apply tw:cursor-ne-resize;
       }
     }
   }
 
-  #brief {
-    padding: 0 15px;
+  #right {
+    button {
+      padding: 0;
+      border: none;
+      @apply tw:bg-transparent tw:cursor-pointer;
+    }
   }
 }
 
