@@ -62,7 +62,7 @@ date = "Feb 2026 – Feb 2028"
 
 [[extra.sections.entries]]
 school = "Univesp – Universidade Virtual do Estado de São Paulo"
-degree = "Bachelor’s Degree in Information Technology (BTI)"
+degree = "Bachelor’s Degree in Information Technology"
 date = "Jul 2025 – Jul 2028"
 
 [[extra.sections.entries]]
