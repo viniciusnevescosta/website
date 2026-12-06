@@ -26,6 +26,12 @@ For [Born2beRoot](https://github.com/viniciusnevescosta/Born2beRoot), I set up a
 
 [Piscine](https://github.com/viniciusnevescosta/Piscine) holds my first C exercises at 42, where I practiced working with pointers, arrays and strings.
 
+### Tools
+
+[Rank02lings](https://github.com/viniciusnevescosta/rank02lings) helps me practice for the Rank 02 exam by fixing broken C programs and running the tests locally.
+
+[normfix](https://github.com/viniciusnevescosta/normfix) fixes common 42 coding style errors and explains the ones that need a manual edit.
+
 ## Etec
 
 For my [final project](@/projects/frogdevs/index.md), our team, FrogDevs, worked with Equilíbrio Natural, a local business with two stores.
@@ -35,9 +41,3 @@ The [inventory app](https://github.com/FrogDevs/equilibrionatural-controle_estoq
 The [Equilíbrio Natural website](https://github.com/FrogDevs/equilibrionatural-website) let customers find a store and check which products were available there.
 
 On the [FrogDevs website](https://github.com/FrogDevs/website), we introduced the team and showed what we built.
-
-## Tools
-
-[Rank02lings](https://github.com/viniciusnevescosta/rank02lings) helps me practice for the Rank 02 exam by fixing broken C programs and running the tests locally.
-
-[normfix](https://github.com/viniciusnevescosta/normfix) fixes common 42 coding style errors and explains the ones that need a manual edit.
