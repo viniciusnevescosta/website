@@ -1,27 +1,27 @@
-# Site, currículo e notas de Vinícius Neves Costa
+# Vinícius Neves Costa
 
-Este repositório reúne o portfólio e o currículo feitos com Zola, além das notas de estudo em Quartz. Cada site tem seu próprio conteúdo, tema e deploy na Vercel.
+Source code for my personal website, bilingual résumé, and study notes.
 
-| Projeto | Código | Site |
+| Project | Source | Live site |
 | --- | --- | --- |
-| Portfólio, artigos, projetos e fotografias | [apps/site](apps/site/) | [viniciusnevescosta.com](https://viniciusnevescosta.com/) |
-| Currículo em português e inglês, com download em PDF | [apps/cv](apps/cv/) | [cv.viniciusnevescosta.com](https://cv.viniciusnevescosta.com/) |
-| Notas de estudo em Quartz | [apps/notes](apps/notes/) | [notes.viniciusnevescosta.com](https://notes.viniciusnevescosta.com/) |
+| Portfolio, articles, and photography | [apps/site](apps/site/) | [viniciusnevescosta.com](https://viniciusnevescosta.com/) |
+| Résumé with PDF downloads | [apps/cv](apps/cv/) | [Português](https://cv.viniciusnevescosta.com/pt/) · [English](https://cv.viniciusnevescosta.com/en/) |
+| Study notes | [apps/notes](apps/notes/) | [notes.viniciusnevescosta.com](https://notes.viniciusnevescosta.com/) |
 
-## Rodar o site principal
+## Portfolio
 
-Com [Zola 0.23.6](https://github.com/getzola/zola/releases/tag/v0.23.6) instalado, execute na raiz do repositório:
+Install [Zola 0.23.6](https://github.com/getzola/zola/releases/tag/v0.23.6), then run these commands from the repository root.
 
 ```sh
 cd apps/site
 zola serve
 ```
 
-Abra [localhost:1111](http://localhost:1111). Os artigos ficam em `content/blog/`, os projetos em `content/projects/` e a apresentação em `content/_index.md`. A galeria usa os dados versionados em `data/photos.json`.
+Open [localhost:1111](http://localhost:1111). Edit the homepage in `content/_index.md`, articles in `content/blog/`, and projects in `content/projects/`. The photo gallery reads from `data/photos.json`.
 
-## Rodar o currículo
+## Résumé
 
-Use Zola 0.23.6 e Node.js 24. A partir da raiz, execute:
+Install Zola 0.23.6 and Node.js 24. From the repository root, run the following commands.
 
 ```sh
 cd apps/cv
@@ -30,11 +30,11 @@ npm run build
 npm run preview
 ```
 
-Abra [localhost:4181](http://localhost:4181). Edite `content/pt/_index.md` para português e `content/_index.en.md` para inglês. Rode `npm run build` novamente para ver as alterações. O botão de download gera o PDF a partir do HTML do idioma selecionado. No macOS, a prévia usa o Google Chrome instalado. A variável `CHROME_BIN` permite indicar outro executável Chromium.
+Open [localhost:4181](http://localhost:4181). Edit `content/pt/_index.md` for Portuguese or `content/_index.en.md` for English, then run `npm run build` again. Each PDF is generated from the selected language’s HTML and print styles when a visitor clicks the download button. On macOS, the local preview uses Google Chrome. Set `CHROME_BIN` to use another Chromium executable.
 
-## Rodar as notas
+## Study notes
 
-Com Node.js 26 e npm instalados, execute a partir da raiz:
+The notes use Quartz 5.4.2. With Node.js 26 and npm installed, run these commands from the repository root.
 
 ```sh
 cd apps/notes
@@ -43,21 +43,27 @@ npx quartz plugin install
 npx quartz build --serve
 ```
 
-Abra [localhost:8080](http://localhost:8080). As notas ficam em `content/` e a configuração do Quartz em `quartz.config.yaml`.
+Open [localhost:8080](http://localhost:8080). Write notes in `content/` and edit site settings in `quartz.config.yaml`.
 
-## Publicação
+## Deployment
 
-A Vercel acompanha a branch `main` em três projetos. Os diretórios raiz são `apps/site` para `website`, `apps/cv` para `resume` e `apps/notes` para `study-notes`. Cada diretório contém seu próprio `vercel.json`.
+Each site deploys from `main` through its own Vercel project and has a `vercel.json` in its project directory.
 
-## Histórico
+| Vercel project | Root directory |
+| --- | --- |
+| `website` | `apps/site` |
+| `resume` | `apps/cv` |
+| `study-notes` | `apps/notes` |
 
-Os commits anteriores à migração usam os caminhos originais. Para consultar uma versão antiga do currículo ou das notas, use as tags `history/cv/<branch>` e `history/notes/main`. Por exemplo:
+## Git history
+
+Before the monorepo, each site lived at the root of its own repository. The résumé's former branches are available under `history/cv/<branch>`, and the original notes branch is tagged `history/notes/main`. Use the paths from the original repositories when looking up older changes.
 
 ```sh
 git log history/cv/main -- content/pt/_index.md
 git log history/notes/main -- content/
 ```
 
-## Licença
+## License
 
-O código dos três projetos está disponível sob a [licença MIT](LICENSE). O [Quartz](apps/notes/LICENSE.txt) e os temas [Serene](apps/site/themes/serene/LICENSE) e [Readable Resume](apps/cv/themes/readable-resume/LICENSE) mantêm os créditos e as licenças originais. Os artigos e fotografias do portfólio mantêm as [condições de uso do conteúdo](apps/site/CONTENT-LICENSE.txt).
+The code for all three sites is available under the [MIT License](LICENSE). [Serene](apps/site/themes/serene/LICENSE), [Readable Resume](apps/cv/themes/readable-resume/LICENSE), and [Quartz](apps/notes/LICENSE.txt) retain their original license notices. The portfolio’s articles and photographs are covered by its [content license](apps/site/CONTENT-LICENSE.txt).
