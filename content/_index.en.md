@@ -13,7 +13,7 @@ contact = [
 
 [[extra.sections]]
 title = "Summary"
-text = "Full-stack developer with experience in web products, automation, and cloud. Experience across frontend, backend, and infrastructure, with deliveries using Nuxt, React, Spring Boot, Node.js, AWS, and Docker. Experience with SaaS, ETL, cloud cost reduction, and workflow automation."
+text = "Full-stack developer with experience in web products, automation, and cloud. Experience across frontend, backend, and infrastructure, with deliveries using Nuxt, React, Next.js, NestJS, Node.js, AWS, and Docker. Experience with SaaS, ETL, cloud cost reduction, and workflow automation."
 
 [[extra.sections]]
 title = "Experience"
@@ -28,7 +28,7 @@ company = "MTP Brasil"
 title = "Junior Full-Stack Developer"
 date = "Jan 2025 – Feb 2026"
 bullets = [
-  "Worked on the development of a SaaS platform for interacting with customizable AI agents, integrating a Nuxt frontend, Spring Boot backend, Ollama, and PostgreSQL.",
+  "Worked on the development of a SaaS platform for interacting with customizable AI agents, integrating a Nuxt frontend, NestJS backend, Ollama, and PostgreSQL.",
   "Contributed to the development of a recruitment SaaS using C#, React, MySQL, and a microservices architecture for resume analysis.",
   "Built workflow automations with n8n, including LinkedIn scraping, email campaign triggers, and certificate generation.",
 ]
@@ -46,7 +46,7 @@ bullets = [
 [[extra.sections]]
 title = "Technologies"
 lines = [
-  { label = "Web", text = "React, Vue, Svelte, Astro, WordPress" },
+  { label = "Web", text = "React, Next.js, NestJS, Vue, Svelte, Astro, WordPress" },
   { label = "Languages", text = "C, Python, JavaScript/TypeScript, Shell Script" },
   { label = "Databases", text = "PostgreSQL, MySQL, MongoDB, Firebase" },
   { label = "Infrastructure and cloud", text = "Linux, Docker, n8n, AWS, Azure" },

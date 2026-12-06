@@ -13,7 +13,7 @@ contact = [
 
 [[extra.sections]]
 title = "Resumo"
-text = "Desenvolvedor full stack com experiência em produtos web, automação e cloud. Atuação em frontend, backend e infraestrutura, com entregas em Nuxt, React, Spring Boot, Node.js, AWS e Docker. Experiência com SaaS, ETL, redução de custos em nuvem e automação de workflows."
+text = "Desenvolvedor full stack com experiência em produtos web, automação e cloud. Atuação em frontend, backend e infraestrutura, com entregas em Nuxt, React, Next.js, NestJS, Node.js, AWS e Docker. Experiência com SaaS, ETL, redução de custos em nuvem e automação de workflows."
 
 [[extra.sections]]
 title = "Experiência"
@@ -28,7 +28,7 @@ company = "MTP Brasil"
 title = "Desenvolvedor Full Stack Júnior"
 date = "Jan 2025 – Fev 2026"
 bullets = [
-  "Atuação no desenvolvimento de uma plataforma SaaS para interação com agentes de IA personalizáveis, integrando frontend em Nuxt, backend em Spring Boot, Ollama e PostgreSQL.",
+  "Atuação no desenvolvimento de uma plataforma SaaS para interação com agentes de IA personalizáveis, integrando frontend em Nuxt, backend em NestJS, Ollama e PostgreSQL.",
   "Participação no desenvolvimento de um SaaS de recrutamento com C#, React, MySQL e arquitetura de microserviços para análise de currículos.",
   "Criação de automações de workflow com n8n, incluindo scraping de LinkedIn, disparos de campanhas de e-mail e geração de certificados.",
 ]
@@ -46,7 +46,7 @@ bullets = [
 [[extra.sections]]
 title = "Tecnologias"
 lines = [
-  { label = "Web", text = "React, Vue, Svelte, Astro, WordPress" },
+  { label = "Web", text = "React, Next.js, NestJS, Vue, Svelte, Astro, WordPress" },
   { label = "Linguagens", text = "C, Python, JavaScript/TypeScript, Shell Script" },
   { label = "Banco de dados", text = "PostgreSQL, MySQL, MongoDB, Firebase" },
   { label = "Infraestrutura e nuvem", text = "Linux, Docker, n8n, AWS, Azure" },
